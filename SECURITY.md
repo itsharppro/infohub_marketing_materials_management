@@ -2,7 +2,7 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are currently being supported with security updates.
+Security updates are provided by the maintainers – Andrii Voznesenskyi and ITSharpPRO (IT Pro Software Development).
 
 | Version | Supported          |
 | ------- | ------------------ |
@@ -11,9 +11,7 @@ Use this section to tell people about which versions of your project are current
 
 ## Reporting a Vulnerability
 
-Tell users how to report a vulnerability. Provide a step by step guide:
-
-1. Email the vulnerability report to [security@example.com].
+1. Email the vulnerability report to [info@itsharppro.com](mailto:info@itsharppro.com) (copy: [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)).
 2. Expect a response within 48 hours.
 3. Do not publicly disclose the vulnerability.
 

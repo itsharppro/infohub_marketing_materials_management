@@ -1,0 +1,15 @@
+InfoHub – Marketing Materials Management System
+Copyright 2024–2026 Andrii Voznesenskyi and ITSharpPRO – IT Pro Software Development.
+
+This product was designed and developed by Andrii Voznesenskyi (https://github.com/SaintAngeLs)
+and ITSharpPRO – IT Pro Software Development (https://itsharppro.com, info@itsharppro.com).
+
+Licensed under the Apache License, Version 2.0 (see LICENSE). Under section 4(d) of the licence,
+any redistribution or derivative work must keep this NOTICE file, including the attribution above.
+
+This product includes third-party software:
+- Laravel framework (MIT) – https://laravel.com
+- Laravel Breeze, Tinker, Sail, Pint (MIT)
+- efureev/laravel-trees (MIT), maatwebsite/excel (MIT), maennchen/zipstream-php (MIT), nelexa/zip (MIT)
+- Tailwind CSS, Alpine.js, Axios, Vite (MIT)
+Each remains under its own licence.

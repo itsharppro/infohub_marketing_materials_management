@@ -1,9 +1,32 @@
 {
     "name": "laravel/laravel",
     "type": "project",
-    "description": "The skeleton application for the Laravel framework.",
-    "keywords": ["laravel", "framework"],
-    "license": "MIT",
+    "description": "InfoHub – Marketing Materials Management System by Andrii Voznesenskyi and ITSharpPRO (IT Pro Software Development).",
+    "keywords": [
+        "infohub",
+        "marketing-materials",
+        "laravel",
+        "itsharppro"
+    ],
+    "license": "Apache-2.0",
+    "homepage": "https://itsharppro.com",
+    "authors": [
+        {
+            "name": "Andrii Voznesenskyi",
+            "email": "voznesenskijandrej5@gmail.com",
+            "homepage": "https://github.com/SaintAngeLs",
+            "role": "Author, lead developer"
+        },
+        {
+            "name": "ITSharpPRO – IT Pro Software Development",
+            "email": "info@itsharppro.com",
+            "homepage": "https://itsharppro.com",
+            "role": "Development company"
+        }
+    ],
+    "support": {
+        "email": "info@itsharppro.com"
+    },
     "require": {
         "php": "^8.2",
         "efureev/laravel-trees": "^4.0",

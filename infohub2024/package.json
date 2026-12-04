@@ -1,5 +1,11 @@
 {
+    "name": "infohub",
     "private": true,
+    "license": "Apache-2.0",
+    "author": "Andrii Voznesenskyi <voznesenskijandrej5@gmail.com> (https://github.com/SaintAngeLs)",
+    "contributors": [
+        "ITSharpPRO – IT Pro Software Development <info@itsharppro.com> (https://itsharppro.com)"
+    ],
     "type": "module",
     "scripts": {
         "dev": "vite",
