@@ -1,5 +1,20 @@
-# InfoHub - Marketing Materials Management System
-<hr>
+<div align="center">
+
+# InfoHub – Marketing Materials Management System
+
+**Designed and developed by [Andrii Voznesenskyi](https://github.com/SaintAngeLs) · [ITSharpPRO – IT Pro Software Development](https://itsharppro.com)**
+
+[![License: Apache 2.0](https://img.shields.io/badge/license-Apache_2.0-1D88D0?style=for-the-badge)](../LICENSE)
+[![ITSharpPRO](https://img.shields.io/badge/ITSharpPRO-IT_Pro_Software_Development-13232F?style=for-the-badge)](https://itsharppro.com)
+[![Laravel](https://img.shields.io/badge/Laravel-11-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)](https://laravel.com)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
+
+</div>
+
+InfoHub is a portal for distributing marketing materials to a dealership network: a permission-based menu of
+sections, file library with search and tags, car models, dealership (concession) management, user groups and
+registration requests, download statistics with Excel export, and monthly automated reports.
+The application lives in [this folder](.) (Laravel 11, Breeze, Tailwind CSS, Alpine.js).
 
 ## Public Access Before Login
 The following views are available before user authentication:
@@ -114,3 +129,24 @@ Displays a random image from the gallery or one assigned to a specific section a
     1. Menu structure (e.g., laravel-tree or something else like https://www.jstree.com/ for the frontend)
     2. User access
     3. File uploads (e.g., plupload, dropzone, or another)
+
+
+## Authors and ownership
+
+**InfoHub** was designed and developed by **Andrii Voznesenskyi** ([@SaintAngeLs](https://github.com/SaintAngeLs))
+and **ITSharpPRO – IT Pro Software Development** ([itsharppro.com](https://itsharppro.com)).
+
+| | |
+|---|---|
+| **Author, architect, lead developer** | Andrii Voznesenskyi · [@SaintAngeLs](https://github.com/SaintAngeLs) · [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com) |
+| **Development company** | ITSharpPRO – IT Pro Software Development · [itsharppro.com](https://itsharppro.com) · [info@itsharppro.com](mailto:info@itsharppro.com) |
+| **Organisation** | [github.com/itsharppro](https://github.com/itsharppro) |
+
+Full list: [AUTHORS.md](../AUTHORS.md). Questions, support and commercial enquiries: **[info@itsharppro.com](mailto:info@itsharppro.com)**.
+
+## License
+
+Copyright © 2024–2026 Andrii Voznesenskyi and ITSharpPRO – IT Pro Software Development.
+
+Licensed under the [Apache License 2.0](../LICENSE). Redistributions and derivative works must keep the copyright
+notices and the [NOTICE](../NOTICE) file with the attribution to the authors (Apache 2.0, section 4).

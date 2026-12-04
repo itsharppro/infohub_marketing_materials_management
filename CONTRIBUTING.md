@@ -1,6 +1,7 @@
-# Contributing to DSMKT2024
+# Contributing to InfoHub
 
-We love your input! We want to make contributing to this project as easy and transparent as possible, whether it's:
+InfoHub is developed by **Andrii Voznesenskyi** ([@SaintAngeLs](https://github.com/SaintAngeLs)) and
+**ITSharpPRO – IT Pro Software Development** ([itsharppro.com](https://itsharppro.com)). We love your input! We want to make contributing to this project as easy and transparent as possible, whether it's:
 
 - Reporting a bug
 - Discussing the current state of the code
@@ -17,10 +18,10 @@ We use GitHub to host code, to track issues and feature requests, as well as acc
 In short, when you submit code changes, your submissions are understood to be under the same 
 [Apache 2.0 License](LICENSE) that covers the project.
 
-## Report bugs using Github's [issues](https://github.com/SaintAngeLs/adds_management_app/issues)
+## Report bugs using Github's [issues](../../issues)
 
 We use GitHub issues to track public bugs. Report a bug by 
-[opening a new issue](https://github.com/SaintAngeLs/adds_management_app/issues); it's that easy!
+[opening a new issue](../../issues); it's that easy!
 
 ## Write bug reports with detail, background, and sample code
 
@@ -43,7 +44,13 @@ We use GitHub issues to track public bugs. Report a bug by
 
 ## License
 
-By contributing, you agree that your contributions will be licensed under its Apache 2.0 License.
+By contributing, you agree that your contributions will be licensed under its Apache 2.0 License, and that the
+copyright notices and the [NOTICE](NOTICE) attribution to Andrii Voznesenskyi and ITSharpPRO are kept.
+
+## Maintainers
+
+- Andrii Voznesenskyi – [@SaintAngeLs](https://github.com/SaintAngeLs), [voznesenskijandrej5@gmail.com](mailto:voznesenskijandrej5@gmail.com)
+- ITSharpPRO – IT Pro Software Development – [info@itsharppro.com](mailto:info@itsharppro.com)
 
 ## References
 
